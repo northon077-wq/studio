@@ -47,10 +47,12 @@ export default function Home() {
     {
       name: 'Juliana Paes',
       testimonial: 'O Plano Vip vale cada centavo! Estou sempre em dia com os lançamentos e a qualidade é impecável.',
+      avatar: 'https://picsum.photos/seed/juliana/200/200'
     },
     {
       name: 'Lucas Martins',
       testimonial: 'Finalmente um serviço que entende de mangá. A seleção é incrível e o preço é justo. Recomendo!',
+      avatar: 'https://picsum.photos/seed/lucas/200/200'
     },
   ];
 

@@ -1,112 +1,69 @@
 'use client';
 
-import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
 import { motion } from 'framer-motion';
-import { Check } from 'lucide-react';
-
-const plans = [
-  {
-    name: 'Plano Básico',
-    price: 'R$29,90',
-    features: [
-      'Acesso a 10 leituras mensais',
-      'Recomendações personalizadas',
-      'Acesso antecipado a lançamentos',
-    ],
-    cta: 'Assine Agora',
-  },
-  {
-    name: 'Plano Vip',
-    price: 'R$49,90',
-    features: [
-      'Leituras ilimitadas',
-      'Recomendações personalizadas avançadas',
-      'Acesso exclusivo a conteúdo raro',
-      'Downloads para leitura offline',
-    ],
-    cta: 'Seja VIP',
-    featured: true,
-  },
-];
+import { Sparkles, Zap, Flame, Rocket, ArrowRight } from 'lucide-react';
 
 export default function Home() {
   return (
     <div className="flex flex-col">
-      <section className="relative h-[60vh] w-full text-white">
-        <Image
-          src="https://picsum.photos/seed/comic-hero/1920/1080"
-          alt="Abstract comic book art"
-          data-ai-hint="comic art"
-          fill
-          className="object-cover"
-          priority
-        />
-        <div className="absolute inset-0 bg-black/60" />
-        <div className="relative z-10 flex h-full flex-col items-center justify-center text-center">
-          <motion.h1 
-            className="font-headline text-5xl md:text-7xl lg:text-8xl"
-            initial={{ opacity: 0, y: 20 }}
+      <section className="relative w-full overflow-hidden bg-gradient-to-br from-[#4A1D1F] via-[#4A2E1F] to-[#804D25] py-20 text-white">
+        <div className="absolute -left-16 -top-16 h-48 w-48 rounded-full border border-white/10"></div>
+        <div className="absolute -right-20 top-24 h-40 w-40 border border-white/10 transform rotate-45"></div>
+        <div className="absolute -bottom-24 left-1/4 h-48 w-48 rounded-full bg-white/5"></div>
+        <div className="relative z-10 mx-auto max-w-4xl px-4 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
-            ComicVerse Hub
-          </motion.h1>
-          <motion.p 
-            className="mt-4 max-w-2xl text-lg md:text-xl"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
+            <Badge variant="secondary" className="bg-primary text-primary-foreground py-1.5 px-4 rounded-full font-semibold">
+              <Sparkles className="mr-2 h-4 w-4" />
+              NOVO! Coleção Épica Disponível
+            </Badge>
+          </motion.div>
+          
+          <motion.h1 
+            className="font-headline text-5xl md:text-6xl lg:text-7xl mt-6 font-bold flex items-center justify-center flex-wrap gap-x-4"
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.2 }}
           >
-            Sua jornada definitiva pelo universo dos quadrinhos e mangás.
-          </motion.p>
-          <motion.div
+            Seu Universo de HQs e Mangás Está a Um Clique de Distância!
+            <Zap className="h-10 w-10 text-primary fill-primary" />
+          </motion.h1>
+
+          <motion.p 
+            className="mt-6 max-w-xl mx-auto text-lg text-white/80 flex items-center justify-center gap-2"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.4 }}
           >
-            <Button asChild size="lg" className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90">
-              <Link href="#planos">Conheça os Planos</Link>
+            <Flame className="h-5 w-5 text-accent" />
+            Não perca mais tempo - mergulhe nas histórias épicas que você ama, agora mesmo!
+            <Flame className="h-5 w-5 text-accent" />
+          </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.6 }}
+            className="mt-10"
+          >
+            <Button asChild size="lg" className="group bg-gradient-to-r from-primary to-accent text-primary-foreground rounded-full px-8 py-6 text-lg font-bold shadow-lg hover:shadow-primary/50 transition-all duration-300">
+              <Link href="#">
+                <Rocket className="mr-3 h-5 w-5 transform group-hover:-translate-y-1 group-hover:rotate-12 transition-transform duration-300" />
+                COMEÇAR AVENTURA AGORA
+                <ArrowRight className="ml-3 h-5 w-5 transform group-hover:translate-x-1 transition-transform duration-300" />
+              </Link>
             </Button>
           </motion.div>
         </div>
       </section>
       
-      <section id="planos" className="container mx-auto px-4 py-20 sm:px-6 lg:px-8">
-        <div className="text-center">
-          <h2 className="font-headline text-4xl font-bold sm:text-5xl">Nossos Planos</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-            Escolha o plano perfeito para você e mergulhe em novas aventuras.
-          </p>
-        </div>
-
-        <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2">
-          {plans.map((plan, index) => (
-            <motion.div
-              key={plan.name}
-              className={`rounded-xl border p-8 shadow-lg ${plan.featured ? 'border-primary' : 'border-border'}`}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.2 }}
-            >
-              <h3 className="font-headline text-3xl font-bold">{plan.name}</h3>
-              <p className="mt-4 text-4xl font-bold">{plan.price}<span className="text-lg font-normal text-muted-foreground">/mês</span></p>
-              <ul className="mt-8 space-y-4">
-                {plan.features.map((feature, i) => (
-                  <li key={i} className="flex items-center gap-3">
-                    <Check className="h-5 w-5 text-primary" />
-                    <span>{feature}</span>
-                  </li>
-                ))}
-              </ul>
-              <Button asChild size="lg" className={`mt-10 w-full ${plan.featured ? '' : 'bg-accent text-accent-foreground hover:bg-accent/90'}`}>
-                <Link href="#">{plan.cta}</Link>
-              </Button>
-            </motion.div>
-          ))}
-        </div>
-      </section>
+      {/* The plans section can be re-added here later if needed */}
     </div>
   );
 }

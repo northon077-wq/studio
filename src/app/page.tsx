@@ -4,8 +4,10 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { motion } from 'framer-motion';
-import { Sparkles, Zap, BookOpen, Users, Palette, ArrowRight, CheckCircle, Rocket } from 'lucide-react';
+import { Sparkles, Zap, BookOpen, Users, Palette, ArrowRight, CheckCircle, Rocket, Star } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+
 
 export default function Home() {
   const plans = [
@@ -35,6 +37,27 @@ export default function Home() {
       ],
       cta: 'Tornar-se Vip',
       featured: true,
+    },
+  ];
+
+  const testimonials = [
+    {
+      name: 'Carlos Silva',
+      avatar: 'https://picsum.photos/seed/avatar1/100/100',
+      comment:
+        'A melhor plataforma para ler HQs! Acesso a um catálogo gigante por um preço justo. As recomendações da IA são incríveis e sempre acertam em cheio.',
+    },
+    {
+      name: 'Mariana Oliveira',
+      avatar: 'https://picsum.photos/seed/avatar2/100/100',
+      comment:
+        'O Plano Vip vale cada centavo. Receber HQs e mangás novos toda semana é fantástico. O ComicVerse virou meu companheiro diário de aventuras!',
+    },
+    {
+      name: 'Pedro Almeida',
+      avatar: 'https://picsum.photos/seed/avatar3/100/100',
+      comment:
+        'Finalmente um serviço que entende os fãs de quadrinhos. O design é lindo e a leitura em alta definição é perfeita. Recomendo para todo mundo!',
     },
   ];
 
@@ -171,6 +194,50 @@ export default function Home() {
                   </Button>
                 </CardFooter>
               </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" className="py-20 bg-card/50">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="font-headline text-4xl font-bold">O que nossos Leitores Dizem</h2>
+            <p className="text-muted-foreground mt-2 max-w-xl mx-auto">
+              A confiança de nossa comunidade é nossa maior medalha de honra.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {testimonials.map((testimonial, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <Card className="h-full flex flex-col">
+                  <CardContent className="pt-6 flex-grow">
+                    <div className="flex items-center mb-4">
+                      <Avatar className="h-12 w-12 mr-4">
+                        <AvatarImage src={testimonial.avatar} alt={testimonial.name} />
+                        <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
+                      </Avatar>
+                      <div>
+                        <h4 className="font-bold text-lg">{testimonial.name}</h4>
+                        <div className="flex text-yellow-400">
+                          <Star className="h-5 w-5 fill-current" />
+                          <Star className="h-5 w-5 fill-current" />
+                          <Star className="h-5 w-5 fill-current" />
+                          <Star className="h-5 w-5 fill-current" />
+                          <Star className="h-5 w-5 fill-current" />
+                        </div>
+                      </div>
+                    </div>
+                    <p className="text-muted-foreground italic">"{testimonial.comment}"</p>
+                  </CardContent>
+                </Card>
+              </motion.div>
             ))}
           </div>
         </div>

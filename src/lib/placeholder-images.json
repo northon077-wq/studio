@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Cover for 'Cyber Ronin'",
+      "imageUrl": "https://picsum.photos/seed/cyber-ronin/400/600",
+      "imageHint": "cyberpunk samurai"
+    },
+    {
+      "id": "2",
+      "description": "Cover for 'Galaxy Drifters'",
+      "imageUrl": "https://picsum.photos/seed/galaxy-drifters/400/600",
+      "imageHint": "space opera"
+    },
+    {
+      "id": "3",
+      "description": "Cover for 'The Alchemist's Heir'",
+      "imageUrl": "https://picsum.photos/seed/alchemist-heir/400/600",
+      "imageHint": "fantasy magic"
+    },
+    {
+      "id": "4",
+      "description": "Cover for 'Metro-Guardian'",
+      "imageUrl": "https://picsum.photos/seed/metro-guardian/400/600",
+      "imageHint": "superhero city"
+    },
+    {
+      "id": "5",
+      "description": "Cover for 'Sakura's Vow'",
+      "imageUrl": "https://picsum.photos/seed/sakura-vow/400/600",
+      "imageHint": "samurai girl"
+    },
+    {
+      "id": "6",
+      "description": "Cover for 'Void Chaser'",
+      "imageUrl": "https://picsum.photos/seed/void-chaser/400/600",
+      "imageHint": "space bounty"
+    },
+    {
+      "id": "7",
+      "description": "Cover for 'Dragon's Breath'",
+      "imageUrl": "https://picsum.photos/seed/dragon-breath/400/600",
+      "imageHint": "fantasy dragon"
+    },
+    {
+      "id": "8",
+      "description": "Cover for 'Justice Squad'",
+      "imageUrl": "https://picsum.photos/seed/justice-squad/400/600",
+      "imageHint": "superhero team"
+    }
+  ]
 }

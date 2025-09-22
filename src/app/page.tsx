@@ -26,7 +26,7 @@ export default function Home() {
     {
       name: 'Plano Vip',
       price: 'R$39,90',
-      period: '/mês',
+      period: 'Vitalício',
       description: 'A experiência completa para o verdadeiro fã.',
       features: [
         'Tudo do Plano Básico',

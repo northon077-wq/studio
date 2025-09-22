@@ -41,7 +41,7 @@ export default function Home() {
   const testimonials = [
     {
       name: 'Carlos Silva',
-      avatar: 'https://picsum.photos/seed/carlos/128/128',
+      avatar: 'https://i.imgur.com/8N4Td3I.jpeg',
       testimonial: 'ComicVerse mudou a forma como eu leio HQs. Acesso ilimitado e recomendações que sempre acertam!',
     },
     {

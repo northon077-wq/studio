@@ -4,23 +4,23 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { motion } from 'framer-motion';
-import { Sparkles, Zap, Flame, Rocket, ArrowRight, CheckCircle, BookOpen, Users, Palette } from 'lucide-react';
+import { Sparkles, Zap, BookOpen, Users, Palette, ArrowRight, CheckCircle, Rocket } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
 
 export default function Home() {
   const plans = [
     {
       name: 'Plano Básico',
-      price: 'R$19,90',
-      period: '/mês',
-      description: 'Acesso a uma vasta coleção de HQs e mangás.',
+      price: 'R$299,90',
+      period: 'Vitalício',
+      description: 'Acesso a todos os HQs e mangás para sempre.',
       features: [
-        'Leia até 50 HQs por mês',
+        'Acesso a todos os HQs e mangás',
         'Recomendações personalizadas',
-        'Acesso em 1 dispositivo',
+        'Pagamento único',
         'Suporte por e-mail',
       ],
-      cta: 'Começar com Básico',
+      cta: 'Adquirir Acesso Vitalício',
       featured: false,
     },
     {

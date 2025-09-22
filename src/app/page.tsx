@@ -29,7 +29,8 @@ export default function Home() {
       period: '/mês',
       description: 'A experiência completa para o verdadeiro fã.',
       features: [
-        'Leitura ilimitada',
+        'Tudo do Plano Básico',
+        'Atualizações semanais de HQs e mangás',
         'Acesso antecipado a lançamentos',
         'Leia offline em até 5 dispositivos',
         'Suporte prioritário 24/7',

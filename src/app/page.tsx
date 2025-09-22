@@ -41,17 +41,14 @@ export default function Home() {
   const testimonials = [
     {
       name: 'Carlos Silva',
-      avatar: 'https://i.imgur.com/8N4Td3I.jpeg',
       testimonial: 'ComicVerse mudou a forma como eu leio HQs. Acesso ilimitado e recomendações que sempre acertam!',
     },
     {
       name: 'Juliana Paes',
-      avatar: 'https://picsum.photos/seed/juliana/128/128',
       testimonial: 'O Plano Vip vale cada centavo! Estou sempre em dia com os lançamentos e a qualidade é impecável.',
     },
     {
       name: 'Lucas Martins',
-      avatar: 'https://picsum.photos/seed/lucas/128/128',
       testimonial: 'Finalmente um serviço que entende de mangá. A seleção é incrível e o preço é justo. Recomendo!',
     },
   ];
@@ -217,7 +214,6 @@ export default function Home() {
                             </CardContent>
                             <CardFooter className="mt-4 flex items-center gap-4">
                                 <Avatar>
-                                    <AvatarImage src={testimonial.avatar} alt={testimonial.name} />
                                     <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                                 </Avatar>
                                 <div>

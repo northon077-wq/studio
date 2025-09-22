@@ -19,8 +19,6 @@ export default function Home() {
       features: [
         'Acesso a todos os HQs e mangás',
         'Recomendações personalizadas',
-        'Pagamento único',
-        'Suporte por e-mail',
       ],
       cta: 'Adquirir Acesso Vitalício',
       featured: false,

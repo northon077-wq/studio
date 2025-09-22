@@ -11,7 +11,7 @@ export default function Home() {
   const plans = [
     {
       name: 'Plano Básico',
-      price: 'R$299,90',
+      price: 'R$9,99',
       period: 'Vitalício',
       description: 'Acesso a todos os HQs e mangás para sempre.',
       features: [

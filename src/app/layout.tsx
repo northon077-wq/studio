@@ -3,6 +3,19 @@ import { Toaster } from '@/components/ui/toaster';
 import { SiteHeader } from '@/components/SiteHeader';
 import { Footer } from '@/components/Footer';
 import './globals.css';
+import { Rajdhani, Inter } from 'next/font/google';
+
+const rajdhani = Rajdhani({
+  subsets: ['latin'],
+  weight: ['400', '700'],
+  variable: '--font-headline',
+});
+
+const inter = Inter({
+  subsets: ['latin'],
+  variable: '--font-body',
+});
+
 
 export const metadata: Metadata = {
   title: 'ComicVerse Hub',
@@ -15,15 +28,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Playfair+Display:wght@700&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html lang="en" className={`${rajdhani.variable} ${inter.variable}`}>
       <body className="font-body antialiased">
         <div className="relative flex min-h-screen flex-col">
           <SiteHeader />

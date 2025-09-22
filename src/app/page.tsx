@@ -42,6 +42,7 @@ export default function Home() {
     {
       name: 'Carlos Silva',
       testimonial: 'ComicVerse mudou a forma como eu leio HQs. Acesso ilimitado e recomendações que sempre acertam!',
+      avatar: 'https://www.amambainoticias.com.br/wp-content/uploads/media/images/2304/116992/59cbe4500c0c505b904a6fa421bd4e16d49b831ddcbef.jpg'
     },
     {
       name: 'Juliana Paes',
@@ -214,6 +215,7 @@ export default function Home() {
                             </CardContent>
                             <CardFooter className="mt-4 flex items-center gap-4">
                                 <Avatar>
+                                    {testimonial.avatar && <AvatarImage src={testimonial.avatar} alt={testimonial.name} />}
                                     <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                                 </Avatar>
                                 <div>

@@ -11,7 +11,7 @@ export function SiteHeader() {
         <Link href="/" className="flex items-center space-x-3">
           <Logo className="h-10 w-10 text-primary" />
           <span className="font-headline text-2xl font-bold tracking-wider">
-            ComicVerse Hub
+            ComicVerse
           </span>
         </Link>
       </div>

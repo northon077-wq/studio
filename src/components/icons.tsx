@@ -12,7 +12,7 @@ export function Logo(props: SVGProps<SVGSVGElement>) {
       strokeLinejoin="round"
       {...props}
     >
-      <title>ComicVerse Hub Logo</title>
+      <title>ComicVerse Logo</title>
       <path d="M4 4v16h16" />
       <path d="M8 4v16" />
       <path d="M4 8h16" />

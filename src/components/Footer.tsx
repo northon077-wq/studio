@@ -7,11 +7,11 @@ export function Footer() {
         <div className="flex flex-col items-center gap-4 px-8 md:flex-row md:gap-2 md:px-0">
           <Logo className="h-8 w-8 text-primary" />
           <p className="text-center text-sm leading-loose md:text-left">
-            Built for ComicVerse Hub. The source code is available on your local machine.
+            Built for ComicVerse. The source code is available on your local machine.
           </p>
         </div>
         <p className="text-center text-sm text-muted-foreground md:text-left">
-          © {new Date().getFullYear()} ComicVerse Hub. All rights reserved.
+          © {new Date().getFullYear()} ComicVerse. All rights reserved.
         </p>
       </div>
     </footer>

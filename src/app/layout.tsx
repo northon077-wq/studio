@@ -18,7 +18,7 @@ const inter = Inter({
 
 
 export const metadata: Metadata = {
-  title: 'ComicVerse Hub',
+  title: 'ComicVerse',
   description: 'Your destination for manga and HQs',
 };
 
